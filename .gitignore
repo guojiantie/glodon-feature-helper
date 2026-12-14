@@ -1,0 +1,23 @@
+# Local builds, engineering files and clipboard backups
+*.exe
+*.dll
+*.pdb
+*.zip
+*.dat
+*.bin
+*.log
+*.gbq*
+*.GBQ*
+*.GSP
+*.清单
+*.原特征
+*.新特征
+项目清单.json
+运行记录/
+备份/
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+.env*
